@@ -1,0 +1,1 @@
+Dando continuidade aos meus estudos em Java, hoje o foco foi em encapsulamento e manipulação de classes. No vídeo, mostro a implementação de uma classe Conta com métodos para depósito e retirada, além da aplicação de construtores e métodos assessores (getters/setters).
